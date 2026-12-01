@@ -19,7 +19,7 @@
     "prettier": "3.8.2",
     "rollup": "4.68.9",
     "sass-embedded": "1.108.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "svgo": "4.1.0",
     "vite": "8.4.0",
     "vite-plugin-full-reload": "1.2.0",
