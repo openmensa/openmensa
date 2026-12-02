@@ -90,7 +90,7 @@ end
 group :test do
   gem "capybara", "~> 3.35"
   gem "capybara-email", "~> 3.0"
-  gem "cuprite", "~> 0.13"
+  gem "cuprite", "~> 1.0"
   gem "factory_bot_rails", "~> 6.1"
   gem "rails-controller-testing"
   gem "timecop"
