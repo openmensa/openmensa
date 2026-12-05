@@ -17,7 +17,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "prettier": "3.8.2",
-    "rollup": "4.69.2",
+    "rollup": "4.69.3",
     "sass-embedded": "1.108.2",
     "sharp": "0.35.6",
     "svgo": "4.1.0",
