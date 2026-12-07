@@ -206,7 +206,7 @@ GEM
     geocoder (1.8.7)
       base64 (>= 0.1.0)
       csv (>= 3.0.0)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
     good_job (4.24.2)
       activejob (>= 6.1.0)
@@ -228,7 +228,7 @@ GEM
       base64
       ice_cube (~> 0.16)
       logger
-    ice_cube (0.17.0)
+    ice_cube (0.18.0)
     io-console (0.9.5)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -236,7 +236,7 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     json (3.2.0)
-    jwt (3.3.2)
+    jwt (3.4.0)
       base64
     language_server-protocol (3.17.0.6)
     launchy (3.1.1)
@@ -547,7 +547,7 @@ GEM
     temple (0.10.7)
     thor (1.5.0)
     thruster (0.1.28-x86_64-linux)
-    tilt (2.9.0)
+    tilt (2.10.0)
     timecop (0.9.11)
     timeout (0.6.1)
     tsort (0.2.0)
