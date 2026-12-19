@@ -1,7 +1,7 @@
 # syntax = docker/dockerfile:1.29@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # Required images
-FROM docker.io/ruby:4.0.10-slim-trixie@sha256:618930b22cfbc6260a92c24e876d7d11fd6b5e8c054098d11eaf93cd1ba9c4f2 AS ruby
+FROM docker.io/ruby:4.0.10-slim-trixie@sha256:3716e0bb1ca5aff605c7b018f0ecab7b7990fdce96d12f01fcd62968652692c3 AS ruby
 FROM docker.io/oven/bun:1@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS bun
 
 
