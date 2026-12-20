@@ -7,7 +7,7 @@ import L from "leaflet";
 import "leaflet-hash";
 import { LocateControl } from "leaflet.locatecontrol";
 import "leaflet.locatecontrol/dist/L.Control.Locate.min.css";
-import "leaflet.markercluster";
+import { MarkerClusterGroup } from "leaflet.markercluster";
 import "leaflet/dist/leaflet.css";
 
 import iconRetinaUrl from "leaflet/dist/images/marker-icon-2x.png?url";
@@ -49,7 +49,7 @@ ready(() => {
     new LocateControl().addTo(map);
     map.addLayer(tileLayer);
 
-    const cluster = new L.MarkerClusterGroup({
+    const cluster = new MarkerClusterGroup({
       showCoverageOnHover: false,
       maxClusterRadius: 45,
     });
