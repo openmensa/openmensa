@@ -72,7 +72,7 @@ group :development do
   gem "rubocop-performance", "~> 1.27.0", require: false
   gem "rubocop-rails", "~> 2.38.0", require: false
   gem "rubocop-rspec", "~> 3.11.0", require: false
-  gem "rubocop-rspec_rails", "~> 2.33.0", require: false
+  gem "rubocop-rspec_rails", "~> 2.34.0", require: false
 
   gem "ruby-lsp", require: false
   gem "ruby-lsp-rails", require: false
