@@ -84,7 +84,7 @@ end
 group :development, :test do
   gem "rspec-collection_matchers"
   gem "rspec-its"
-  gem "rspec-rails", "8.1.0"
+  gem "rspec-rails", "8.1.1"
 end
 
 group :test do
