@@ -343,7 +343,7 @@ GEM
     paginate-responder (2.2.0)
       rack-link_headers (>= 2.2)
       responders
-    parallel (2.3.0)
+    parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -434,7 +434,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.1)
     reline (0.8.0)
       io-console (~> 0.9)
     request_store (1.7.0)
@@ -499,7 +499,7 @@ GEM
       rack (>= 1.1)
       rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.44.0, < 2.0)
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     rubocop-rspec_rails (2.34.0)
@@ -642,7 +642,7 @@ DEPENDENCIES
   rubocop-factory_bot (~> 2.28.0)
   rubocop-performance (~> 1.27.0)
   rubocop-rails (~> 2.38.0)
-  rubocop-rspec (~> 3.11.0)
+  rubocop-rspec (~> 3.12.0)
   rubocop-rspec_rails (~> 2.34.0)
   ruby-lsp
   ruby-lsp-rails
